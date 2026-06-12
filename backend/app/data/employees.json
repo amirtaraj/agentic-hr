@@ -1,0 +1,4 @@
+[
+  {"id": "E1042", "name": "Asha Iyer", "email": "asha@example.com", "manager_id": "E2001", "leave_balance": 8, "od_balance": 5},
+  {"id": "E2001", "name": "Priya Raman", "email": "priya@example.com", "manager_id": null, "leave_balance": 12, "od_balance": 6}
+]
